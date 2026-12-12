@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raudatun Wahdana - Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">RAUDATUN.</div>
+
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- PROFILE -->
+    <section class="hero" id="home">
+        <div class="profile">
+
+            <img
+                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500"
+                alt="Foto profil"
+                class="profile-photo"
+            >
+
+            <h1>Raudatun Wahdana</h1>
+
+            <p>Mahasiswa Sistem Informasi</p>
+
+        </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+        <h2>About Me</h2>
+
+        <div class="about-content">
+
+            <div class="about-box">
+                <h3>Who Am I?</h3>
+
+                <p>
+                    Halo! Perkenalkan, nama saya Raudatun Wahdana.
+                    Saya adalah mahasiswa Sistem Informasi yang
+                    memiliki ketertarikan terhadap teknologi,
+                    desain kreatif, dan pengembangan website.
+                    Saya senang mempelajari hal-hal baru dan
+                    mengembangkan kemampuan diri.
+                </p>
+            </div>
+
+            <div class="about-box">
+                <h3>My Goals</h3>
+
+                <p>
+                    Saya ingin terus belajar, mengembangkan
+                    kreativitas, dan meningkatkan kemampuan
+                    dalam bidang teknologi informasi.
+                    Saya berharap dapat menciptakan karya
+                    digital yang menarik dan bermanfaat.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PORTFOLIO -->
+    <section class="portfolio" id="portfolio">
+
+        <h2>My Portfolio</h2>
+
+        <div class="portfolio-container">
+
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=700"
+                    alt="Web Development"
+                >
+
+                <h3>Web Development</h3>
+
+                <p>
+                    Mengenal dan mempelajari pembuatan website
+                    menggunakan HTML, CSS, dan teknologi digital.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=700"
+                    alt="Creative Design"
+                >
+
+                <h3>Creative Design</h3>
+
+                <p>
+                    Mengembangkan kreativitas melalui desain
+                    visual, pemilihan warna, dan tampilan digital.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=700"
+                    alt="Digital Learning"
+                >
+
+                <h3>Digital Learning</h3>
+
+                <p>
+                    Menambah wawasan dan pengetahuan mengenai
+                    teknologi informasi dan perkembangan digital.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <h2>Contact Me</h2>
+
+        <form class="contact-form" id="contactForm">
+
+            <label for="nama">Nama</label>
+            <input
+                type="text"
+                id="nama"
+                placeholder="Masukkan nama Anda"
+                required
+            >
+
+            <label for="email">Email</label>
+            <input
+                type="email"
+                id="email"
+                value="raudatunwahdana@gmail.com"
+                required
+            >
+
+            <label for="pesan">Pesan</label>
+            <textarea
+                id="pesan"
+                rows="5"
+                placeholder="Tuliskan pesan Anda..."
+                required
+            ></textarea>
+
+            <button type="submit">Kirim Pesan</button>
+
+        </form>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Raudatun Wahdana.</p>
+        <p>All Rights Reserved.</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+        const form = document.getElementById("contactForm");
+
+        form.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const nama = document.getElementById("nama").value;
+            const email = document.getElementById("email").value;
+            const pesan = document.getElementById("pesan").value;
+
+            const subject = encodeURIComponent(
+                "Pesan dari " + nama
+            );
+
+            const body = encodeURIComponent(
+                "Nama: " + nama +
+                "\nEmail: " + email +
+                "\nPesan: " + pesan
+            );
+
+            window.location.href =
+                "mailto:raudatunwahdana@gmail.com" +
+                "?subject=" + subject +
+                "&body=" + body;
+        });
+    </script>
+
+</body>
+</html>

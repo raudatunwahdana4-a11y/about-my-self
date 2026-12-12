@@ -1,0 +1,291 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f9ff;
+    color: #344b63;
+}
+
+
+/* NAVBAR */
+header {
+    background: #245b83;
+    padding: 20px 10%;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #a9ddff;
+}
+
+
+/* PROFILE */
+.hero {
+    background: linear-gradient(
+        135deg,
+        #c6e5fa,
+        #eaf5ff
+    );
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.profile-photo {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid white;
+    box-shadow: 0 5px 20px rgba(36,91,131,0.25);
+}
+
+.profile h1 {
+    margin-top: 15px;
+    font-size: 30px;
+    color: #245b83;
+}
+
+.profile p {
+    margin-top: 8px;
+    color: #587b99;
+}
+
+
+/* ABOUT */
+.about {
+    padding: 45px 10%;
+    text-align: center;
+}
+
+h2 {
+    color: #245b83;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.about-content {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.about-box {
+    width: 50%;
+    text-align: left;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    border-bottom: 4px solid #64a9d9;
+    box-shadow: 0 5px 18px rgba(36,91,131,0.09);
+    transition: 0.3s;
+}
+
+.about-box:hover {
+    transform: translateY(-4px);
+}
+
+.about-box h3 {
+    color: #317cae;
+    margin-bottom: 13px;
+}
+
+.about-box p {
+    color: #61758a;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+
+/* PORTFOLIO */
+.portfolio {
+    background: #dceefa;
+    padding: 45px 10%;
+    text-align: center;
+}
+
+.portfolio-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    width: 33.33%;
+    padding: 12px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(36,91,131,0.12);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(36,91,131,0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.card h3 {
+    color: #317cae;
+    margin: 14px 0 10px;
+}
+
+.card p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #61758a;
+    padding: 0 5px 10px;
+}
+
+
+/* CONTACT */
+.contact {
+    padding: 45px 10% 60px;
+    text-align: center;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: auto;
+    text-align: left;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(36,91,131,0.09);
+}
+
+.contact-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    color: #245b83;
+    font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccdfed;
+    background: #f8fbff;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #398cc3;
+    box-shadow: 0 0 6px rgba(57,140,195,0.2);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #245b83;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #398cc3;
+}
+
+
+/* FOOTER */
+footer {
+    background: #245b83;
+    padding: 22px;
+    text-align: center;
+    color: white;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-menu {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .about-content,
+    .portfolio-container {
+        flex-direction: column;
+    }
+
+    .about-box,
+    .card {
+        width: 100%;
+    }
+
+    .profile h1 {
+        font-size: 24px;
+    }
+
+    .about,
+    .portfolio,
+    .contact {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+}
